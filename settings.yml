@@ -1,14 +1,17 @@
 use_default_settings: true
 
 server:
-  secret_key: "PUT-A-LONG-RANDOM-STRING-HERE-9f8a7b6c5d4e3f2a1b"
+  secret_key: "REPLACE-WITH-YOUR-OWN-RANDOM-STRING"
   limiter: false
   image_proxy: false
+  default_http_headers:
+    Access-Control-Allow-Origin: "*"
 
 search:
   formats:
     - html
     - json
+  autocomplete: duckduckgo
 
 engines:
   - name: google
@@ -16,4 +19,16 @@ engines:
   - name: bing
     disabled: true
   - name: mojeek
+    disabled: false
+      - name: duckduckgo
+    disabled: false
+  - name: brave
+    disabled: false
+  - name: wikipedia
+    disabled: false
+  - name: duckduckgo images
+    disabled: false
+  - name: duckduckgo news
+    disabled: false
+  - name: duckduckgo videos
     disabled: false
