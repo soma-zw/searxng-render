@@ -1,7 +1,7 @@
 use_default_settings: true
 
 server:
-  secret_key: "REPLACE-WITH-YOUR-OWN-RANDOM-STRING"
+  secret_key: "68cd439170878367ae818942877fad59c43fba9e87bf43029949e7c6fc55d538"
   limiter: false
   image_proxy: false
   default_http_headers:
@@ -20,7 +20,7 @@ engines:
     disabled: true
   - name: mojeek
     disabled: false
-      - name: duckduckgo
+  - name: duckduckgo
     disabled: false
   - name: brave
     disabled: false
