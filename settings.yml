@@ -1,0 +1,19 @@
+use_default_settings: true
+
+server:
+  secret_key: "PUT-A-LONG-RANDOM-STRING-HERE-9f8a7b6c5d4e3f2a1b"
+  limiter: false
+  image_proxy: false
+
+search:
+  formats:
+    - html
+    - json
+
+engines:
+  - name: google
+    disabled: true
+  - name: bing
+    disabled: true
+  - name: mojeek
+    disabled: false
